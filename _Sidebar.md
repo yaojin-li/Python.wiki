@@ -1,7 +1,7 @@
 # 目录
 
 ## Algorithms 算法
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [Getting Started with Kingfisher](https://github.com/lixj-zj/Python/tree/master/Algorithms)
 * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 
 ## Basics 基础
