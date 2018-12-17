@@ -1,31 +1,28 @@
-测试侧边栏
+# 目录
 
-## Getting Started
+## Algorithms 算法
 * [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 
-## Algorithm
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-
-## Basics
+## Basics 基础
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
 
-## Blockchains
+## Blockchains 区块链
 * [Ask a question](http://stackoverflow.com/search?q=kingfisher)
 
-## Finance
+## Finance 金融
 * [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
 
-## Practice
+## Practice 刻意练习
 * [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
 
-## Spider
+## Spider 爬虫
 * [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
 
-## Test
+## DataProcessing 数据处理
 * [API Reference](http://onevcat.github.io/Kingfisher/)
 
-## Information
+## otherfiles 其他
 * [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
 
 
