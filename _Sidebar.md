@@ -18,15 +18,18 @@
 * [codeTechnique](https://github.com/lixj-zj/Python/blob/master/Practice/codeTechnique)
 
 ## Spider 爬虫
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [Spider](https://github.com/lixj-zj/Python/tree/master/Spider)
 
 ## DataProcessing 数据处理
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [DataProcessing](https://github.com/lixj-zj/Python/tree/master/DataProcessing)
+
+## Interesting 有趣内容
+* [Interesting](https://github.com/lixj-zj/Python/tree/master/Interesting)
 
 ## PythonWeb 后端架构
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [PythonWeb](https://github.com/lixj-zj/Python/tree/master/PythonWeb)
 
 ## otherfiles 其他
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [otherfiles](https://github.com/lixj-zj/Python/tree/master/otherfiles)
 
 
