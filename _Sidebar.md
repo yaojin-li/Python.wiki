@@ -1,20 +1,21 @@
 # 目录
 
 ## Algorithms 算法
-* [Getting Started with Kingfisher](https://github.com/lixj-zj/Python/tree/master/Algorithms)
-* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [classicAlgorithmQuestions](https://github.com/lixj-zj/Python/tree/master/Algorithms)
 
 ## Basics 基础
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [Basics](https://github.com/lixj-zj/Python/tree/master/Basics)
 
 ## Blockchains 区块链
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
+* [Blockchains](https://github.com/lixj-zj/Python/tree/master/Blockchains)
 
 ## Finance 金融
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
+* [loanModelAnalysis](https://github.com/lixj-zj/Python/tree/master/Finance/loanModelAnalysis)
+* [VaRModel](https://github.com/lixj-zj/Python/tree/master/Finance/VaRModel)
 
 ## Practice 刻意练习
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [Basic](https://github.com/lixj-zj/Python/tree/master/Practice/Basic)
+* [codeTechnique](https://github.com/lixj-zj/Python/blob/master/Practice/codeTechnique)
 
 ## Spider 爬虫
 * [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
